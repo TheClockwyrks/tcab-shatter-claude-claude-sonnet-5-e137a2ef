@@ -10,6 +10,8 @@ out/
 # Playwright verification scratch.
 test-results/
 playwright-report/
+.qa/
+.tmp-video/
 
 # Logs.
 *.log
